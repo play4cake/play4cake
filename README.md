@@ -1,16 +1,68 @@
-## Hi there 👋
+<p align="center"><img src="docs/banner.png" alt="play4cake · self-hosting · game servers · small tools" width="100%"></p>
 
-<!--
-**play4cake/play4cake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Self-hosting, game servers and small tools that save clicks.<br>
+Селфхостинг, игровые серверы и небольшие утилиты, которые экономят клики.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://steamcommunity.com/id/play4cake"><img src="https://img.shields.io/badge/Steam-play4cake-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
+  <a href="https://github.com/play4cake?tab=repositories"><img src="https://img.shields.io/github/stars/play4cake?affiliations=OWNER&style=for-the-badge&label=stars&color=3fd0c9" alt="Stars"></a>
+  <a href="https://github.com/play4cake?tab=followers"><img src="https://img.shields.io/github/followers/play4cake?style=for-the-badge&label=followers&color=5aa8ff" alt="Followers"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-0b1a2e?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
+## 🧰 Projects · Проекты
+
+| Project | What it is · Что это | Release |
+| --- | --- | --- |
+| 🏆 [steamhunters-friends-autoupdater](https://github.com/play4cake/steamhunters-friends-autoupdater) | Chrome extension that presses Update on SteamHunters for you and all your friends.<br>Расширение Chrome: само жмёт «Обновить» на SteamHunters для вас и всех друзей. | ![release](https://img.shields.io/github/v/release/play4cake/steamhunters-friends-autoupdater?include_prereleases&label=) |
+| ⚔️ [lgsm-valheim-dedicated-playfab-crossplay-vanila](https://github.com/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila) | Valheim dedicated server for Docker and Podman: LinuxGSM, PlayFab crossplay, vanilla.<br>Выделенный сервер Valheim для Docker и Podman: LinuxGSM, кроссплей PlayFab, без модов. | ![release](https://img.shields.io/github/v/release/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila?include_prereleases&label=) |
+| 🛢️ [lgsm-rust-dedicated-steamdeck-verified-modded](https://github.com/play4cake/lgsm-rust-dedicated-steamdeck-verified-modded) | Rust dedicated server for Docker and Podman: LinuxGSM, Oxide plugin pack, Steam Deck friendly.<br>Выделенный сервер Rust для Docker и Podman: LinuxGSM, набор плагинов Oxide, работает со Steam Deck. | ![release](https://img.shields.io/github/v/release/play4cake/lgsm-rust-dedicated-steamdeck-verified-modded?include_prereleases&label=) |
+| 🧟 [lgsm-killingfloor1-dedicated-achievements-whitelisted](https://github.com/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted) | Killing Floor 1 dedicated server for Docker and Podman: LinuxGSM and a mutator preset.<br>Выделенный сервер Killing Floor 1 для Docker и Podman: LinuxGSM и набор мутаторов. | ![release](https://img.shields.io/github/v/release/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted?include_prereleases&label=) |
+| 📡 [elecard-deploy](https://github.com/play4cake/elecard-deploy) | Deploy kit for the Elecard Boro probe: systemd, Docker, Podman and a Windows service.<br>Набор для запуска пробника Elecard Boro: systemd, Docker, Podman и служба Windows. | — |
+
+## 📡 Activity · Активность
+
+<!-- ACTIVITY:START -->
+<table>
+<tr>
+<th align="left">🚀 Latest releases · Последние релизы</th>
+<th align="left">🔀 Recent pull requests · Последние PR</th>
+</tr>
+<tr valign="top">
+<td>
+<ul>
+<li><a href="https://github.com/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted/releases/tag/v0.9.0">Killing Floor 1 server v0.9.0 <sub>pre-release</sub></a> · Dec 15, 2026</li>
+<li><a href="https://github.com/play4cake/lgsm-rust-dedicated-steamdeck-verified-modded/releases/tag/v0.9.0">Rust server v0.9.0 <sub>pre-release</sub></a> · Dec 15, 2026</li>
+<li><a href="https://github.com/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila/releases/tag/v1.0.0">Valheim server v1.0.0</a> · Dec 15, 2026</li>
+<li><a href="https://github.com/play4cake/steamhunters-friends-autoupdater/releases/tag/v2.3.1">SteamHunters autoupdater v2.3.1</a> · Dec 15, 2026</li>
+<li><a href="https://github.com/play4cake/steamhunters-friends-autoupdater/releases/tag/v2.3.0">SteamHunters autoupdater v2.3.0</a> · Dec 15, 2026</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>🟣 <a href="https://github.com/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted/pull/1">LICENSE: plain MIT, third-party notes in THIRD-PARTY.md</a> · Killing Floor 1 server #1</li>
+<li>🟣 <a href="https://github.com/play4cake/elecard-deploy/pull/1">README: badges like in the other play4cake repos</a> · Elecard deploy #1</li>
+<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/4">README: English and Russian in one file</a> · SteamHunters autoupdater #4</li>
+<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/3">README: skip window range is 0 to 24 hours</a> · SteamHunters autoupdater #3</li>
+<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/2">Limit skip window to 24 hours</a> · SteamHunters autoupdater #2</li>
+</ul>
+</td>
+</tr>
+</table>
+<!-- ACTIVITY:END -->
+
+## 📊 GitHub metrics · Метрики GitHub
+
+<p align="center"><img src="metrics/metrics.svg" alt="GitHub metrics" width="100%"></p>
+
+<p align="center"><sub>Activity and metrics are refreshed once a day by <a href=".github/workflows/profile.yml">GitHub Actions</a> · Активность и метрики обновляются раз в день через GitHub Actions</sub></p>
