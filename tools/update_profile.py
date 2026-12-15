@@ -23,6 +23,7 @@ SHORT = {
     "lgsm-killingfloor1-dedicated-achievements-whitelisted": "Killing Floor 1 server",
     "lgsm-rust-dedicated-steamdeck-verified-modded": "Rust server",
     "lgsm-valheim-dedicated-playfab-crossplay-vanila": "Valheim server",
+    "lgsm-zombie-panic-source": "Zombie Panic! Source server",
     "steamhunters-friends-autoupdater": "SteamHunters autoupdater",
     "elecard-deploy": "Elecard deploy",
 }
