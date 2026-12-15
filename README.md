@@ -50,6 +50,7 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/1">Profile README with projects, activity and daily metrics</a> · play4cake #1</li>
 <li>🟣 <a href="https://github.com/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted/pull/1">LICENSE: plain MIT, third-party notes in THIRD-PARTY.md</a> · Killing Floor 1 server #1</li>
 <li>🟣 <a href="https://github.com/play4cake/elecard-deploy/pull/1">README: badges like in the other play4cake repos</a> · Elecard deploy #1</li>
 <li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/4">README: English and Russian in one file</a> · SteamHunters autoupdater #4</li>
