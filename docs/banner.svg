@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a2e"/>
+      <stop offset="0.6" stop-color="#0f2f45"/>
+      <stop offset="1" stop-color="#0d4a52"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fd0c9" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#3fd0c9" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#5aa8ff" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12324a"/>
+      <stop offset="1" stop-color="#0a1f30"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+
+  <!-- faint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 64H1280M0 128H1280M0 192H1280M0 256H1280"/>
+    <path d="M160 0V320M320 0V320M480 0V320M640 0V320M800 0V320M960 0V320M1120 0V320"/>
+  </g>
+
+  <!-- waves -->
+  <g fill="none" stroke="url(#wave)" stroke-linecap="round">
+    <path d="M0 262 C 120 222, 220 302, 340 262 S 560 222, 680 262 S 900 302, 1020 262 S 1180 230, 1280 250" stroke-width="3" opacity="0.5"/>
+    <path d="M0 284 C 130 254, 240 310, 360 284 S 590 254, 710 284 S 930 310, 1050 284 S 1200 266, 1280 276" stroke-width="2" opacity="0.3"/>
+  </g>
+
+  <!-- server racks -->
+  <g transform="translate(905 58)">
+    <g>
+      <rect width="150" height="190" rx="12" fill="url(#rack)" stroke="#3fd0c9" stroke-opacity="0.55" stroke-width="2"/>
+      <g fill="#0b1a2e" stroke="#5aa8ff" stroke-opacity="0.35">
+        <rect x="16" y="18" width="118" height="34" rx="6"/>
+        <rect x="16" y="64" width="118" height="34" rx="6"/>
+        <rect x="16" y="110" width="118" height="34" rx="6"/>
+      </g>
+      <g fill="#3fd0c9"><circle cx="34" cy="35" r="5"/><circle cx="34" cy="81" r="5"/><circle cx="34" cy="127" r="5" fill="#5aa8ff"/></g>
+      <g stroke="#8fb7d6" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round">
+        <path d="M56 35H116M56 81H104M56 127H112"/>
+      </g>
+      <path d="M16 168H134" stroke="#3fd0c9" stroke-opacity="0.35" stroke-width="2"/>
+    </g>
+    <g transform="translate(178 34)">
+      <rect width="120" height="156" rx="12" fill="url(#rack)" stroke="#5aa8ff" stroke-opacity="0.5" stroke-width="2"/>
+      <g fill="#0b1a2e" stroke="#3fd0c9" stroke-opacity="0.35">
+        <rect x="14" y="16" width="92" height="30" rx="6"/>
+        <rect x="14" y="58" width="92" height="30" rx="6"/>
+        <rect x="14" y="100" width="92" height="30" rx="6"/>
+      </g>
+      <g fill="#5aa8ff"><circle cx="30" cy="31" r="4.5"/><circle cx="30" cy="73" r="4.5" fill="#3fd0c9"/><circle cx="30" cy="115" r="4.5"/></g>
+      <g stroke="#8fb7d6" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round">
+        <path d="M48 31H92M48 73H86M48 115H94"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- title -->
+  <text x="80" y="150" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="84" font-weight="700" fill="#e6f4ff">play4cake</text>
+  <text x="84" y="200" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="28" fill="#8fd9d4">self-hosting · game servers · small tools</text>
+  <g font-family="Ubuntu Mono, 'DejaVu Sans Mono', monospace" font-size="20" fill="#5aa8ff" fill-opacity="0.85">
+    <text x="84" y="240">$ docker · podman · linuxgsm · systemd</text>
+  </g>
+</svg>
