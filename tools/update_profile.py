@@ -28,6 +28,7 @@ SHORT = {
     "dns-resolver-checker": "DNS resolver checker",
     "container-notify": "Container notify",
     "mangohud-steamdeck-style": "MangoHud presets",
+    "xfce-panels-gnome-style": "Xfce panels",
     "elecard-deploy": "Elecard deploy",
 }
 
