@@ -31,6 +31,7 @@ SHORT = {
     "grafana-dashboards-valheim-exporter": "Grafana Valheim exporter",
     "mangohud-steamdeck-style": "MangoHud presets",
     "xfce-panels-gnome-style": "Xfce panels",
+    "telegram-snap-webview-fix": "Telegram snap WebView fix",
     "elecard-deploy": "Elecard deploy",
 }
 
