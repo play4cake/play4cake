@@ -45,21 +45,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/mangohud-steamdeck-style/releases/tag/v1.0.0">MangoHud presets v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/container-notify/releases/tag/v1.0.0">Container notify v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/dns-resolver-checker/releases/tag/v1.0.0">DNS resolver checker v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/lgsm-zombie-panic-source/releases/tag/v0.9.0">Zombie Panic! Source server v0.9.0 <sub>pre-release</sub></a> · Dec 15, 2026</li>
 <li><a href="https://github.com/play4cake/steamhunters-friends-autoupdater/releases/tag/v2.3.2">SteamHunters autoupdater v2.3.2</a> · Dec 15, 2026</li>
-<li><a href="https://github.com/play4cake/lgsm-killingfloor1-dedicated-achievements-whitelisted/releases/tag/v0.9.0">Killing Floor 1 server v0.9.0 <sub>pre-release</sub></a> · Dec 15, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/4">README: add mangohud-steamdeck-style</a> · play4cake #4</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/1">Fix ShellCheck warning in ensure_panel</a> · xfce-panels-gnome-style #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/3">README: add dns-resolver-checker and container-notify</a> · play4cake #3</li>
 <li>🟣 <a href="https://github.com/play4cake/container-notify/pull/1">Use a plain if in the installer</a> · Container notify #1</li>
 <li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/1">Explain two ShellCheck exceptions</a> · DNS resolver checker #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/2">README: add the Zombie Panic! Source server</a> · play4cake #2</li>
-<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/5">Fix &quot;unexpected response (HTTP 200)&quot;, mark private profiles (2.3.2)</a> · SteamHunters autoupdater #5</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/1">Profile README with projects, activity and daily metrics</a> · play4cake #1</li>
 </ul>
 </td>
 </tr>
