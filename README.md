@@ -49,21 +49,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/telegram-snap-webview-fix/releases/tag/v1.0.0">Telegram snap WebView fix v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/releases/tag/v1.0.0">Grafana Valheim exporter v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/grafana-dashboards-voice-exporter/releases/tag/v1.0.0">Grafana voice exporter v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/mangohud-steamdeck-style/releases/tag/v1.0.0">MangoHud presets v1.0.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/container-notify/releases/tag/v1.0.0">Container notify v1.0.0</a> · Dec 16, 2026</li>
-<li><a href="https://github.com/play4cake/dns-resolver-checker/releases/tag/v1.0.0">DNS resolver checker v1.0.0</a> · Dec 16, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/7">README: add telegram-snap-webview-fix</a> · play4cake #7</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/6">README: add Grafana dashboards for voice and Valheim</a> · play4cake #6</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/5">README: add xfce-panels-gnome-style</a> · play4cake #5</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/4">README: add mangohud-steamdeck-style</a> · play4cake #4</li>
 <li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/1">Fix ShellCheck warning in ensure_panel</a> · Xfce panels #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/3">README: add dns-resolver-checker and container-notify</a> · play4cake #3</li>
-<li>🟣 <a href="https://github.com/play4cake/container-notify/pull/1">Use a plain if in the installer</a> · Container notify #1</li>
 </ul>
 </td>
 </tr>
