@@ -27,6 +27,8 @@ SHORT = {
     "steamhunters-friends-autoupdater": "SteamHunters autoupdater",
     "dns-resolver-checker": "DNS resolver checker",
     "container-notify": "Container notify",
+    "grafana-dashboards-voice-exporter": "Grafana voice exporter",
+    "grafana-dashboards-valheim-exporter": "Grafana Valheim exporter",
     "mangohud-steamdeck-style": "MangoHud presets",
     "xfce-panels-gnome-style": "Xfce panels",
     "elecard-deploy": "Elecard deploy",
