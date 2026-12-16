@@ -59,8 +59,9 @@
     </g>
   </g>
 
-  <!-- title -->
-  <text x="80" y="150" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="84" font-weight="700" fill="#e6f4ff">play4cake</text>
+  <!-- topics -->
+  <text x="84" y="120" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="28" fill="#8fd9d4">microservices · handy configs</text>
+  <text x="84" y="160" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="28" fill="#8fd9d4">clean desktop style</text>
   <text x="84" y="200" font-family="Ubuntu, 'Segoe UI', Arial, sans-serif" font-size="28" fill="#8fd9d4">self-hosting · game servers · small tools</text>
   <g font-family="Ubuntu Mono, 'DejaVu Sans Mono', monospace" font-size="20" fill="#5aa8ff" fill-opacity="0.85">
     <text x="84" y="240">$ docker · podman · linuxgsm · systemd</text>

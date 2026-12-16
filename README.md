@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.png" alt="play4cake · self-hosting · game servers · small tools" width="100%"></p>
+<p align="center"><img src="docs/banner.png" alt="microservices · handy configs · clean desktop style · self-hosting · game servers · small tools · docker · podman · linuxgsm · systemd" width="100%"></p>
 
 <p align="center">
 Self-hosting, game servers and small tools that save clicks.<br>
