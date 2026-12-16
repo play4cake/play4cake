@@ -55,12 +55,12 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/5">README: add xfce-panels-gnome-style</a> · play4cake #5</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/4">README: add mangohud-steamdeck-style</a> · play4cake #4</li>
-<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/1">Fix ShellCheck warning in ensure_panel</a> · xfce-panels-gnome-style #1</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/1">Fix ShellCheck warning in ensure_panel</a> · Xfce panels #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/3">README: add dns-resolver-checker and container-notify</a> · play4cake #3</li>
 <li>🟣 <a href="https://github.com/play4cake/container-notify/pull/1">Use a plain if in the installer</a> · Container notify #1</li>
 <li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/1">Explain two ShellCheck exceptions</a> · DNS resolver checker #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/2">README: add the Zombie Panic! Source server</a> · play4cake #2</li>
 </ul>
 </td>
 </tr>
