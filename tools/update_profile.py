@@ -25,6 +25,8 @@ SHORT = {
     "lgsm-valheim-dedicated-playfab-crossplay-vanila": "Valheim server",
     "lgsm-zombie-panic-source": "Zombie Panic! Source server",
     "steamhunters-friends-autoupdater": "SteamHunters autoupdater",
+    "dns-resolver-checker": "DNS resolver checker",
+    "container-notify": "Container notify",
     "elecard-deploy": "Elecard deploy",
 }
 
