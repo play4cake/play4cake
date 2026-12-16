@@ -27,6 +27,7 @@ SHORT = {
     "steamhunters-friends-autoupdater": "SteamHunters autoupdater",
     "dns-resolver-checker": "DNS resolver checker",
     "container-notify": "Container notify",
+    "mangohud-steamdeck-style": "MangoHud presets",
     "elecard-deploy": "Elecard deploy",
 }
 
