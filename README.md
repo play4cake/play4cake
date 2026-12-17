@@ -51,21 +51,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.0.0">GitHub notify v1.0.0</a> · Dec 17, 2026</li>
 <li><a href="https://github.com/play4cake/dozzle-agent-socket-proxy/releases/tag/v1.0.0">Dozzle agent socket proxy v1.0.0</a> · Dec 17, 2026</li>
 <li><a href="https://github.com/play4cake/container-notify/releases/tag/v1.1.0">Container notify v1.1.0</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/xfce-panels-gnome-style/releases/tag/v1.0.1">Xfce panels v1.0.1</a> · Dec 16, 2026</li>
 <li><a href="https://github.com/play4cake/elecard-deploy/releases/tag/v1.0.1">Elecard deploy v1.0.1</a> · Dec 16, 2026</li>
-<li><a href="https://github.com/play4cake/telegram-snap-webview-fix/releases/tag/v1.0.0">Telegram snap WebView fix v1.0.0</a> · Dec 16, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/9">README: add github-notify</a> · play4cake #9</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/8">README: add dozzle-agent-socket-proxy</a> · play4cake #8</li>
 <li>🟣 <a href="https://github.com/play4cake/dozzle-agent-socket-proxy/pull/1">First CI fixes</a> · Dozzle agent socket proxy #1</li>
 <li>🟣 <a href="https://github.com/play4cake/container-notify/pull/2">Health messages only when the state lasts 2 minutes</a> · Container notify #2</li>
 <li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/2">Changelog for 1.0.1, README: say what was really tested</a> · Xfce panels #2</li>
 <li>🟣 <a href="https://github.com/play4cake/telegram-snap-webview-fix/pull/1">tests: fix ShellCheck SC2034 for STUB</a> · Telegram snap WebView fix #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/7">README: add telegram-snap-webview-fix</a> · play4cake #7</li>
 </ul>
 </td>
 </tr>
