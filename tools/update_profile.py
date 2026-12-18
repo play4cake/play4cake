@@ -27,6 +27,7 @@ SHORT = {
     "steamhunters-friends-autoupdater": "SteamHunters autoupdater",
     "dns-resolver-checker": "DNS resolver checker",
     "container-notify": "Container notify",
+    "image-keeper": "Image keeper",
     "github-notify": "GitHub notify",
     "dozzle-agent-socket-proxy": "Dozzle agent socket proxy",
     "grafana-dashboards-voice-exporter": "Grafana voice exporter",
