@@ -35,6 +35,8 @@ SHORT = {
     "xfce-panels-gnome-style": "Xfce panels",
     "telegram-snap-webview-fix": "Telegram snap WebView fix",
     "elecard-deploy": "Elecard deploy",
+    "valheim-interactive-map": "Valheim map",
+    "amneziawg-dkms-el10": "AmneziaWG for EL10",
 }
 
 QUERY = """
