@@ -63,12 +63,12 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/13">chore: drop committed Python bytecode, add .gitignore</a> · play4cake #13</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/3">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Xfce panels #3</li>
+<li>🟣 <a href="https://github.com/play4cake/valheim-interactive-map/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Valheim map #1</li>
+<li>🟣 <a href="https://github.com/play4cake/telegram-snap-webview-fix/pull/2">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Telegram snap WebView fix #2</li>
+<li>🟣 <a href="https://github.com/play4cake/amneziawg-dkms-el10/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · AmneziaWG for EL10 #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/12">README: add image-keeper</a> · play4cake #12</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/11">README: add valheim-interactive-map and amneziawg-dkms-el10</a> · play4cake #11</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/10">README: Valheim server, Steam achievements work</a> · play4cake #10</li>
-<li>🟣 <a href="https://github.com/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila/pull/1">README: the world preset is tested and keeps Steam achievements on</a> · Valheim server #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/9">README: add github-notify</a> · play4cake #9</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/8">README: add dozzle-agent-socket-proxy</a> · play4cake #8</li>
 </ul>
 </td>
 </tr>
