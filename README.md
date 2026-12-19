@@ -63,12 +63,12 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/1">Publish with GitHub Actions: fresh stars and releases every day, link preview pictures</a> · play4cake.github.io #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/13">chore: drop committed Python bytecode, add .gitignore</a> · play4cake #13</li>
 <li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/3">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Xfce panels #3</li>
 <li>🟣 <a href="https://github.com/play4cake/valheim-interactive-map/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Valheim map #1</li>
 <li>🟣 <a href="https://github.com/play4cake/telegram-snap-webview-fix/pull/2">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Telegram snap WebView fix #2</li>
 <li>🟣 <a href="https://github.com/play4cake/amneziawg-dkms-el10/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · AmneziaWG for EL10 #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/12">README: add image-keeper</a> · play4cake #12</li>
 </ul>
 </td>
 </tr>
