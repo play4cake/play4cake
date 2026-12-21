@@ -165,6 +165,7 @@
 <rect x="782" y="200" width="11" height="11" rx="2" fill="#13716f"><title>2026-12-18: 8</title></rect>
 <rect x="782" y="214" width="11" height="11" rx="2" fill="#27a39c"><title>2026-12-19: 22</title></rect>
 <rect x="796" y="130" width="11" height="11" rx="2" fill="#0e4a4f"><title>2026-12-20: 2</title></rect>
+<rect x="796" y="144" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-21: 0</title></rect>
 <text x="30" y="262" class="h">Languages · by code size</text>
 <clipPath id="bar"><rect x="30" y="276" width="780" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
