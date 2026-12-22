@@ -55,21 +55,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.0.0">Desktop HDD stats v1.0.0</a> · Dec 22, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.0.0">Image keeper v1.0.0</a> · Dec 18, 2026</li>
 <li><a href="https://github.com/play4cake/amneziawg-dkms-el10/releases/tag/v1.0.0">AmneziaWG for EL10 v1.0.0</a> · Dec 18, 2026</li>
 <li><a href="https://github.com/play4cake/valheim-interactive-map/releases/tag/v1.0.0">Valheim map v1.0.0</a> · Dec 18, 2026</li>
 <li><a href="https://github.com/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila/releases/tag/v1.0.1">Valheim server v1.0.1</a> · Dec 18, 2026</li>
-<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.0.0">GitHub notify v1.0.0</a> · Dec 17, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/15">README: separate EN and RU project descriptions, add desktop-hdd-stats</a> · play4cake #15</li>
 <li>🟣 <a href="https://github.com/play4cake/github-notify/pull/1">Mark events that GitHub shows late</a> · GitHub notify #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/1">Publish with GitHub Actions: fresh stars and releases every day, link preview pictures</a> · play4cake.github.io #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/13">chore: drop committed Python bytecode, add .gitignore</a> · play4cake #13</li>
 <li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/3">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Xfce panels #3</li>
 <li>🟣 <a href="https://github.com/play4cake/valheim-interactive-map/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Valheim map #1</li>
-<li>🟣 <a href="https://github.com/play4cake/telegram-snap-webview-fix/pull/2">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Telegram snap WebView fix #2</li>
 </ul>
 </td>
 </tr>
