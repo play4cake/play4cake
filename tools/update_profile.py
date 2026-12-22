@@ -29,6 +29,7 @@ SHORT = {
     "container-notify": "Container notify",
     "image-keeper": "Image keeper",
     "github-notify": "GitHub notify",
+    "desktop-hdd-stats": "Desktop HDD stats",
     "dozzle-agent-socket-proxy": "Dozzle agent socket proxy",
     "grafana-dashboards-voice-exporter": "Grafana voice exporter",
     "grafana-dashboards-valheim-exporter": "Grafana Valheim exporter",
