@@ -40,6 +40,7 @@ SHORT = {
     "telegram-snap-webview-fix": "Telegram snap WebView fix",
     "elecard-deploy": "Elecard deploy",
     "valheim-interactive-map": "Valheim map",
+    "valheim-server-builder": "Valheim builder",
     "amneziawg-dkms-el10": "AmneziaWG for EL10",
 }
 
