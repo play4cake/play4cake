@@ -56,21 +56,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.2.0">Desktop HDD stats v1.2.0</a> · Dec 23, 2026</li>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.1.0">Desktop HDD stats v1.1.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.0.0">Desktop HDD stats v1.0.0</a> · Dec 22, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.0.0">Image keeper v1.0.0</a> · Dec 18, 2026</li>
 <li><a href="https://github.com/play4cake/amneziawg-dkms-el10/releases/tag/v1.0.0">AmneziaWG for EL10 v1.0.0</a> · Dec 18, 2026</li>
-<li><a href="https://github.com/play4cake/valheim-interactive-map/releases/tag/v1.0.0">Valheim map v1.0.0</a> · Dec 18, 2026</li>
-<li><a href="https://github.com/play4cake/lgsm-valheim-dedicated-playfab-crossplay-vanila/releases/tag/v1.0.1">Valheim server v1.0.1</a> · Dec 18, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/1">1.1.0: warnings for every sign of HDD, SSD and NVMe trouble</a> · Desktop HDD stats #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/2">Add desktop-hdd-stats, refresh GitHub data</a> · play4cake.github.io #2</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/15">README: separate EN and RU project descriptions, add desktop-hdd-stats</a> · play4cake #15</li>
-<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/1">Mark events that GitHub shows late</a> · GitHub notify #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/1">Publish with GitHub Actions: fresh stars and releases every day, link preview pictures</a> · play4cake.github.io #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/13">chore: drop committed Python bytecode, add .gitignore</a> · play4cake #13</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/9">CHANGELOG: dependency updates from Dependabot</a> · Desktop HDD stats #9</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/16">README: add conky-skins</a> · play4cake #16</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/4">Add conky-skins to Linux desktop</a> · play4cake.github.io #4</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/5">Dependabot for pip, the base image and compose; overheat threshold named in the dashboards</a> · Desktop HDD stats #5</li>
+<li>🟣 <a href="https://github.com/play4cake/conky-skins/pull/1">Filter the interface name before conky_parse, neutral VPN label example</a> · Conky skins #1</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/4">Release 1.2.0: dashboards explain the problem counters</a> · Desktop HDD stats #4</li>
 </ul>
 </td>
 </tr>
