@@ -57,21 +57,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.2.0">snapd cleaner v1.2.0</a> · Dec 23, 2026</li>
+<li><a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/releases/tag/v1.1.0">Grafana Valheim exporter v1.1.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.2.0">Desktop HDD stats v1.2.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.1.0">Desktop HDD stats v1.1.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.0.0">Desktop HDD stats v1.0.0</a> · Dec 22, 2026</li>
-<li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.0.0">Image keeper v1.0.0</a> · Dec 18, 2026</li>
-<li><a href="https://github.com/play4cake/amneziawg-dkms-el10/releases/tag/v1.0.0">AmneziaWG for EL10 v1.0.0</a> · Dec 18, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/17">README: add snapd-daily-cleaner</a> · play4cake #17</li>
+<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/pull/1">1.1.0: lines with a color code, optional world save and BepInEx mods</a> · Grafana Valheim exporter #1</li>
 <li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/9">CHANGELOG: dependency updates from Dependabot</a> · Desktop HDD stats #9</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/16">README: add conky-skins</a> · play4cake #16</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/4">Add conky-skins to Linux desktop</a> · play4cake.github.io #4</li>
 <li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/5">Dependabot for pip, the base image and compose; overheat threshold named in the dashboards</a> · Desktop HDD stats #5</li>
-<li>🟣 <a href="https://github.com/play4cake/conky-skins/pull/1">Filter the interface name before conky_parse, neutral VPN label example</a> · Conky skins #1</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/4">Release 1.2.0: dashboards explain the problem counters</a> · Desktop HDD stats #4</li>
 </ul>
 </td>
 </tr>
