@@ -36,6 +36,7 @@ SHORT = {
     "mangohud-steamdeck-style": "MangoHud presets",
     "xfce-panels-gnome-style": "Xfce panels",
     "conky-skins": "Conky skins",
+    "snapd-daily-cleaner": "snapd cleaner",
     "telegram-snap-webview-fix": "Telegram snap WebView fix",
     "elecard-deploy": "Elecard deploy",
     "valheim-interactive-map": "Valheim map",
