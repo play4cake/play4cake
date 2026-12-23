@@ -58,21 +58,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.0.1">Image keeper v1.0.1</a> · Dec 23, 2026</li>
+<li><a href="https://github.com/play4cake/valheim-server-builder/releases/tag/v0.1.1">Valheim builder v0.1.1</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.2.0">snapd cleaner v1.2.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/releases/tag/v1.1.0">Grafana Valheim exporter v1.1.0</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.2.0">Desktop HDD stats v1.2.0</a> · Dec 23, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.1.0">Desktop HDD stats v1.1.0</a> · Dec 23, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.0.0">Desktop HDD stats v1.0.0</a> · Dec 22, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟢 <a href="https://github.com/play4cake/play4cake.github.io/pull/6">Add valheim-server-builder to Game servers</a> · play4cake.github.io #6</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/18">README: add valheim-server-builder</a> · play4cake #18</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/1">1.0.1: fix HTML escaping in the host hook on bash 5.2+</a> · Image keeper #1</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/5">Add snapd-daily-cleaner to Linux desktop</a> · play4cake.github.io #5</li>
+<li>🟣 <a href="https://github.com/play4cake/valheim-server-builder/pull/1">README: download the ready zip from the release</a> · Valheim builder #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/17">README: add snapd-daily-cleaner</a> · play4cake #17</li>
-<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/pull/1">1.1.0: lines with a color code, optional world save and BepInEx mods</a> · Grafana Valheim exporter #1</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/9">CHANGELOG: dependency updates from Dependabot</a> · Desktop HDD stats #9</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/16">README: add conky-skins</a> · play4cake #16</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/4">Add conky-skins to Linux desktop</a> · play4cake.github.io #4</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/5">Dependabot for pip, the base image and compose; overheat threshold named in the dashboards</a> · Desktop HDD stats #5</li>
 </ul>
 </td>
 </tr>
