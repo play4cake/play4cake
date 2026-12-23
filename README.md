@@ -64,12 +64,12 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/1">1.1.0: warnings for every sign of HDD, SSD and NVMe trouble</a> · Desktop HDD stats #1</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/2">Add desktop-hdd-stats, refresh GitHub data</a> · play4cake.github.io #2</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/15">README: separate EN and RU project descriptions, add desktop-hdd-stats</a> · play4cake #15</li>
 <li>🟣 <a href="https://github.com/play4cake/github-notify/pull/1">Mark events that GitHub shows late</a> · GitHub notify #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/1">Publish with GitHub Actions: fresh stars and releases every day, link preview pictures</a> · play4cake.github.io #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/13">chore: drop committed Python bytecode, add .gitignore</a> · play4cake #13</li>
-<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/3">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Xfce panels #3</li>
-<li>🟣 <a href="https://github.com/play4cake/valheim-interactive-map/pull/1">tools/audit.sh: drop a host-specific port from the SSH pattern</a> · Valheim map #1</li>
 </ul>
 </td>
 </tr>
