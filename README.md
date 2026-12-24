@@ -67,12 +67,12 @@ Self-hosting, game servers and small tools that save clicks.<br>
 </td>
 <td>
 <ul>
-<li>🟢 <a href="https://github.com/play4cake/play4cake.github.io/pull/6">Add valheim-server-builder to Game servers</a> · play4cake.github.io #6</li>
+<li>🟢 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/10">Release 1.2.1: SMART parsing fixes, 24-hour clock in dashboards</a> · Desktop HDD stats #10</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/7">image-keeper: release v1.0.1</a> · play4cake.github.io #7</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/6">Add valheim-server-builder to Game servers</a> · play4cake.github.io #6</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/18">README: add valheim-server-builder</a> · play4cake #18</li>
 <li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/1">1.0.1: fix HTML escaping in the host hook on bash 5.2+</a> · Image keeper #1</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/5">Add snapd-daily-cleaner to Linux desktop</a> · play4cake.github.io #5</li>
-<li>🟣 <a href="https://github.com/play4cake/valheim-server-builder/pull/1">README: download the ready zip from the release</a> · Valheim builder #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/17">README: add snapd-daily-cleaner</a> · play4cake #17</li>
 </ul>
 </td>
 </tr>
