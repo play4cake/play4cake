@@ -45,7 +45,7 @@ SHORT = {
 }
 
 QUERY = """
-query($login: String!, $prs: String!) {
+query($login: String!, $prs: String!, $merged: String!, $opened: String!, $mergedWeek: String!) {
   user(login: $login) {
     login name createdAt
     followers { totalCount }
@@ -71,14 +71,25 @@ query($login: String!, $prs: String!) {
   search(query: $prs, type: ISSUE, first: 6) {
     nodes { ... on PullRequest { title url number merged state createdAt repository { name } } }
   }
+  merged: search(query: $merged, type: ISSUE, first: 1) { issueCount }
+  opened: search(query: $opened, type: ISSUE, first: 1) { issueCount }
+  mergedWeek: search(query: $mergedWeek, type: ISSUE, first: 1) { issueCount }
 }
 """
 
 
+# Pull Shark achievement: merged pull requests, levels x1..x4.
+PULL_SHARK = (2, 16, 128, 1024)
+
+
 def graphql(token):
+    week_ago = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime("%Y-%m-%d")
     body = json.dumps({"query": QUERY, "variables": {
         "login": LOGIN,
         "prs": f"author:{LOGIN} is:pr is:public sort:created-desc",
+        "merged": f"author:{LOGIN} is:pr is:merged",
+        "opened": f"author:{LOGIN} is:pr",
+        "mergedWeek": f"author:{LOGIN} is:pr is:merged merged:>={week_ago}",
     }}).encode()
     req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
         "Authorization": "Bearer " + token, "Content-Type": "application/json",
@@ -228,6 +239,39 @@ def languages(x, y, width, repos):
     return out
 
 
+def pull_requests(y, width, data, days):
+    """Row with all-time pull request counts, the last 7 days and Pull Shark progress."""
+    merged, opened = data["merged"]["issueCount"], data["opened"]["issueCount"]
+    week = sum(d["contributionCount"] for d in days[-7:])
+    out = [f'<text x="30" y="{y}" class="h">Pull requests · all time</text>']
+    cols = [("merged", merged), ("opened", opened), ("merged · 7 days", data["mergedWeek"]["issueCount"]),
+            ("contributions · 7 days", week)]
+    for i, (label, value) in enumerate(cols):
+        x = 30 + i * 118
+        out.append(f'<text x="{x}" y="{y + 34}" class="num">{esc(value)}</text>')
+        out.append(f'<text x="{x}" y="{y + 54}" class="t">{esc(label)}</text>')
+
+    got = sum(1 for t in PULL_SHARK if merged >= t)
+    x, bar = 530, width - 560
+    out.append(f'<text x="{x}" y="{y}" class="h">Achievement · Pull Shark</text>')
+    if got == len(PULL_SHARK):
+        out.append(f'<text x="{x}" y="{y + 30}" class="v">x{got} · top level reached</text>')
+        frac, note = 1.0, f"{merged} merged pull requests"
+    else:
+        goal = PULL_SHARK[got]
+        level = f"x{got} → x{got + 1}" if got else "next: x1"
+        out.append(f'<text x="{x}" y="{y + 30}" class="v">{esc(level)}</text>')
+        out.append(f'<text x="{x + bar}" y="{y + 30}" class="v" text-anchor="end">{merged} / {goal}</text>')
+        frac, note = merged / goal, f"{goal - merged} more merged pull requests to x{got + 1}"
+    out.append(f'<defs><linearGradient id="shark" x1="0" x2="1"><stop offset="0" stop-color="{ACCENT}"/>'
+               f'<stop offset="1" stop-color="{ACCENT2}"/></linearGradient></defs>')
+    out.append(f'<rect x="{x}" y="{y + 40}" width="{bar}" height="10" rx="5" fill="{LEVELS[0]}" stroke="{BORDER}"/>')
+    if frac > 0:
+        out.append(f'<rect x="{x}" y="{y + 40}" width="{max(10, bar * min(frac, 1)):.1f}" height="10" rx="5" fill="url(#shark)"/>')
+    out.append(f'<text x="{x}" y="{y + 68}" class="t">{esc(note)}</text>')
+    return out
+
+
 def build_svg(data):
     user = data["user"]
     cc = user["contributionsCollection"]
@@ -238,13 +282,13 @@ def build_svg(data):
     years = years_since(user["createdAt"])
     joined = f"Joined GitHub {years} year{'s' if years != 1 else ''} ago"
 
-    width, height = 840, 360
+    width, height = 840, 420
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         f"<style>text{{font-family:{FONT};fill:{TEXT}}}"
         f".h{{font-size:14px;font-weight:600;fill:{ACCENT}}}"
         f".t{{font-size:13px;fill:{MUTED}}}.v{{font-size:13px;font-weight:600}}"
-        f".big{{font-size:22px;font-weight:700}}.sub{{font-size:13px;fill:{MUTED}}}</style>",
+        f".big{{font-size:22px;font-weight:700}}.num{{font-size:20px;font-weight:700}}.sub{{font-size:13px;fill:{MUTED}}}</style>",
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="10" fill="{BG}" stroke="{BORDER}"/>',
         f'<text x="30" y="44" class="big">{esc(user["login"])}</text>',
         f'<text x="30" y="66" class="sub">{esc(user["name"] or "")} · {esc(joined)} · '
@@ -264,7 +308,9 @@ def build_svg(data):
         ("Followers", user["followers"]["totalCount"]),
     ])
     parts += calendar(530, 112, cc["contributionCalendar"]["weeks"])
-    parts += languages(30, 262, width - 60, repos)
+    days = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
+    parts += pull_requests(262, width, data, days)
+    parts += languages(30, 352, width - 60, repos)
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
 
