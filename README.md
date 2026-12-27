@@ -58,21 +58,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.0">image-keeper-dockerd v1.0.0</a> · Dec 27, 2026</li>
+<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.0.1">GitHub notify v1.0.1</a> · Dec 27, 2026</li>
+<li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.3.1">snapd cleaner v1.3.1</a> · Dec 27, 2026</li>
 <li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.0.2">hw-error-notify v1.0.2</a> · Dec 27, 2026</li>
 <li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.3.0">snapd cleaner v1.3.0</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.0.1">hw-error-notify v1.0.1</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.3.1">jobs-feed v1.3.1</a> · Dec 24, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.2.1">Desktop HDD stats v1.2.1</a> · Dec 24, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/hw-error-notify/pull/1">1.0.2: a broken bot keeps the queue</a> · hw-error-notify #1</li>
-<li>🟣 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/1">1.3.0: queue unsent Telegram messages</a> · snapd cleaner #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/19">Metrics card: all-time pull requests and Pull Shark progress</a> · play4cake #19</li>
-<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/5">SECURITY.md: how to report a vulnerability privately</a> · Xfce panels #5</li>
-<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/4">Dependabot: keep the GitHub Actions up to date</a> · Xfce panels #4</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/8">Dependabot: keep the GitHub Actions up to date</a> · play4cake.github.io #8</li>
+<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/6">CI: check JavaScript syntax, the manifest version and the release zip</a> · SteamHunters autoupdater #6</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper-dockerd/pull/2">Publish the release image to ghcr.io</a> · image-keeper-dockerd #2</li>
+<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/6">Publish the release image to ghcr.io</a> · GitHub notify #6</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/12">Publish the release image to ghcr.io</a> · Desktop HDD stats #12</li>
+<li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/5">Image workflow: keep the health check (Docker format)</a> · jobs-feed #5</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/3">Image workflow: keep the health check (Docker format)</a> · Image keeper #3</li>
 </ul>
 </td>
 </tr>
