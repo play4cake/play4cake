@@ -58,21 +58,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.0.1">hw-error-notify v1.0.1</a> · Dec 27, 2026</li>
 <li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.3.1">jobs-feed v1.3.1</a> · Dec 24, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.2.1">Desktop HDD stats v1.2.1</a> · Dec 24, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.0.1">Image keeper v1.0.1</a> · Dec 23, 2026</li>
 <li><a href="https://github.com/play4cake/valheim-server-builder/releases/tag/v0.1.1">Valheim builder v0.1.1</a> · Dec 23, 2026</li>
-<li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.2.0">snapd cleaner v1.2.0</a> · Dec 23, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/10">Release 1.2.1: SMART parsing fixes, 24-hour clock in dashboards</a> · Desktop HDD stats #10</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/7">image-keeper: release v1.0.1</a> · play4cake.github.io #7</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/6">Add valheim-server-builder to Game servers</a> · play4cake.github.io #6</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/18">README: add valheim-server-builder</a> · play4cake #18</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/1">1.0.1: fix HTML escaping in the host hook on bash 5.2+</a> · Image keeper #1</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/5">Add snapd-daily-cleaner to Linux desktop</a> · play4cake.github.io #5</li>
+<li>🟢 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/1">1.3.0: queue unsent Telegram messages</a> · snapd cleaner #1</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/19">Metrics card: all-time pull requests and Pull Shark progress</a> · play4cake #19</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/5">SECURITY.md: how to report a vulnerability privately</a> · Xfce panels #5</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/4">Dependabot: keep the GitHub Actions up to date</a> · Xfce panels #4</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/8">Dependabot: keep the GitHub Actions up to date</a> · play4cake.github.io #8</li>
+<li>🟣 <a href="https://github.com/play4cake/mangohud-steamdeck-style/pull/1">SECURITY.md: how to report a vulnerability privately</a> · MangoHud presets #1</li>
 </ul>
 </td>
 </tr>
