@@ -62,21 +62,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
-<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.0">image-keeper-dockerd v1.0.0</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.0.1">GitHub notify v1.0.1</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.3.1">snapd cleaner v1.3.1</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.0.2">hw-error-notify v1.0.2</a> · Dec 27, 2026</li>
-<li><a href="https://github.com/play4cake/snapd-daily-cleaner/releases/tag/v1.3.0">snapd cleaner v1.3.0</a> · Dec 27, 2026</li>
+<li><a href="https://github.com/play4cake/github-nx-notifications/releases/tag/v0.1.0">GitHub + Nextcloud notify v0.1.0</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.4.0">GitHub notify v1.4.0</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.4.0">jobs-feed v1.4.0</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.3.0">Desktop HDD stats v1.3.0</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.1.1">HW error notify v1.1.1</a> · Dec 27, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/6">CI: check JavaScript syntax, the manifest version and the release zip</a> · SteamHunters autoupdater #6</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper-dockerd/pull/2">Publish the release image to ghcr.io</a> · image-keeper-dockerd #2</li>
-<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/6">Publish the release image to ghcr.io</a> · GitHub notify #6</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/12">Publish the release image to ghcr.io</a> · Desktop HDD stats #12</li>
-<li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/5">Image workflow: keep the health check (Docker format)</a> · jobs-feed #5</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/3">Image workflow: keep the health check (Docker format)</a> · Image keeper #3</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/20">Projects: hw-error-notify, image-keeper-dockerd, jobs-feed, github-nx-notifications</a> · play4cake #20</li>
+<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/7">github-notify 1.4.0: weekly summary, activity metrics, optional alert gateway</a> · GitHub notify #7</li>
+<li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/6">Release 1.4.0: optional alert gateway for ops messages, comments in English</a> · jobs-feed #6</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/13">Release 1.3.0: optional alert gateway, roomier dashboards</a> · Desktop HDD stats #13</li>
+<li>🟣 <a href="https://github.com/play4cake/hw-error-notify/pull/3">1.1.1: SetCredential fallback that systemd accepts in a unit file</a> · HW error notify #3</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/4">1.1.0: optional alert gateway, straight to Telegram as fallback</a> · Image keeper #4</li>
 </ul>
 </td>
 </tr>
