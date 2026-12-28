@@ -42,6 +42,10 @@ SHORT = {
     "valheim-interactive-map": "Valheim map",
     "valheim-server-builder": "Valheim builder",
     "amneziawg-dkms-el10": "AmneziaWG for EL10",
+    "hw-error-notify": "HW error notify",
+    "image-keeper-dockerd": "Image keeper (Docker)",
+    "jobs-feed": "jobs-feed",
+    "github-nx-notifications": "GitHub + Nextcloud notify",
 }
 
 QUERY = """
