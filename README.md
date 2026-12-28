@@ -63,21 +63,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
-<li><a href="https://github.com/play4cake/github-nx-notifications/releases/tag/v0.1.0">GitHub + Nextcloud notify v0.1.0</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.4.0">GitHub notify v1.4.0</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.4.0">jobs-feed v1.4.0</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.3.0">Desktop HDD stats v1.3.0</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/hw-error-notify/releases/tag/v1.1.1">HW error notify v1.1.1</a> · Dec 27, 2026</li>
+<li><a href="https://github.com/play4cake/games-notify/releases/tag/v0.2.3">games-notify v0.2.3</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/github-nx-notifications/releases/tag/v0.1.2">GitHub + Nextcloud notify v0.1.2</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.1">Image keeper (Docker) v1.0.1</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.4.1">Desktop HDD stats v1.4.1</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.4.2">GitHub notify v1.4.2</a> · Dec 28, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/20">Projects: hw-error-notify, image-keeper-dockerd, jobs-feed, github-nx-notifications</a> · play4cake #20</li>
-<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/7">github-notify 1.4.0: weekly summary, activity metrics, optional alert gateway</a> · GitHub notify #7</li>
-<li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/6">Release 1.4.0: optional alert gateway for ops messages, comments in English</a> · jobs-feed #6</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/13">Release 1.3.0: optional alert gateway, roomier dashboards</a> · Desktop HDD stats #13</li>
-<li>🟣 <a href="https://github.com/play4cake/hw-error-notify/pull/3">1.1.1: SetCredential fallback that systemd accepts in a unit file</a> · HW error notify #3</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/4">1.1.0: optional alert gateway, straight to Telegram as fallback</a> · Image keeper #4</li>
+<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/3">0.2.3: stop signal reaches steamcmd; repair an incomplete steamcmd install</a> · games-notify #3</li>
+<li>🟣 <a href="https://github.com/play4cake/github-nx-notifications/pull/5">0.1.2: signed images, how to verify them</a> · GitHub + Nextcloud notify #5</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/7">1.1.1: signed images, how to verify them</a> · Image keeper #7</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/17">1.4.1: signed images, how to verify them</a> · Desktop HDD stats #17</li>
+<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/11">1.4.2: signed images, how to verify them</a> · GitHub notify #11</li>
+<li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/8">README: how to verify the signed image</a> · DNS resolver checker #8</li>
 </ul>
 </td>
 </tr>
