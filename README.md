@@ -63,21 +63,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/games-notify/releases/tag/v0.2.4">games-notify v0.2.4</a> · Dec 28, 2026</li>
 <li><a href="https://github.com/play4cake/games-notify/releases/tag/v0.2.3">games-notify v0.2.3</a> · Dec 28, 2026</li>
 <li><a href="https://github.com/play4cake/github-nx-notifications/releases/tag/v0.1.2">GitHub + Nextcloud notify v0.1.2</a> · Dec 28, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.1">Image keeper (Docker) v1.0.1</a> · Dec 28, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.4.1">Desktop HDD stats v1.4.1</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/github-notify/releases/tag/v1.4.2">GitHub notify v1.4.2</a> · Dec 28, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/6">README: 0.2.4 in the examples, compact badges in one row</a> · games-notify #6</li>
+<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/18">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · Desktop HDD stats #18</li>
+<li>🟣 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/5">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · snapd cleaner #5</li>
+<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/5">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · games-notify #5</li>
+<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/4">0.2.4: stop signal interrupts any poll, not only steamcmd</a> · games-notify #4</li>
 <li>🟣 <a href="https://github.com/play4cake/games-notify/pull/3">0.2.3: stop signal reaches steamcmd; repair an incomplete steamcmd install</a> · games-notify #3</li>
-<li>🟣 <a href="https://github.com/play4cake/github-nx-notifications/pull/5">0.1.2: signed images, how to verify them</a> · GitHub + Nextcloud notify #5</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper/pull/7">1.1.1: signed images, how to verify them</a> · Image keeper #7</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/17">1.4.1: signed images, how to verify them</a> · Desktop HDD stats #17</li>
-<li>🟣 <a href="https://github.com/play4cake/github-notify/pull/11">1.4.2: signed images, how to verify them</a> · GitHub notify #11</li>
-<li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/8">README: how to verify the signed image</a> · DNS resolver checker #8</li>
 </ul>
 </td>
 </tr>
