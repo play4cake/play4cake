@@ -65,21 +65,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/ventoy-black-theme/releases/tag/v0.1.0">ventoy-black-theme v0.1.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.1.2">Image keeper v1.1.2</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.2">Image keeper (Docker) v1.0.2</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/ak820-pro-tool/releases/tag/v0.1.0">AK820 Pro tool v0.1.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.1">Desktop HDD stats v1.5.1</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/conky-skins/releases/tag/v1.0.0">Conky skins v1.0.0</a> · Dec 30, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/9">Dependabot: keep the GitHub Actions up to date</a> · SteamHunters autoupdater #9</li>
-<li>🟣 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/7">README: badges of the same size as in the other repositories</a> · snapd cleaner #7</li>
-<li>🟣 <a href="https://github.com/play4cake/dozzle-agent-socket-proxy/pull/7">Add CHANGELOG.md</a> · Dozzle agent socket proxy #7</li>
-<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-voice-exporter/pull/8">Add CHANGELOG.md</a> · Grafana voice exporter #8</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/13">Add CHANGELOG.md and SECURITY.md</a> · play4cake.github.io #13</li>
-<li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/11">Add CHANGELOG.md</a> · DNS resolver checker #11</li>
+<li>🟣 <a href="https://github.com/play4cake/valheim-server-builder/pull/4">Comments in English and Russian</a> · Valheim builder #4</li>
+<li>🟣 <a href="https://github.com/play4cake/telegram-visord-notify/pull/6">Comments in English and Russian</a> · Telegram visord notify #6</li>
+<li>🟣 <a href="https://github.com/play4cake/image-keeper-dockerd/pull/10">Comments in English and Russian</a> · Image keeper (Docker) #10</li>
+<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/12">Comments in English and Russian</a> · Xfce panels #12</li>
+<li>🟣 <a href="https://github.com/play4cake/valheim-interactive-map/pull/3">Comments in English and Russian</a> · Valheim map #3</li>
+<li>🟣 <a href="https://github.com/play4cake/telegram-snap-webview-fix/pull/5">Comments in English and Russian</a> · Telegram snap WebView fix #5</li>
 </ul>
 </td>
 </tr>
