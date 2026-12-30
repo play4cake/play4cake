@@ -54,6 +54,7 @@ SHORT = {
     "telegram-visord-notify": "Telegram visord notify",
     "games-notify": "Games notify",
     "ak820-pro-tool": "AK820 Pro tool",
+    "ventoy-black-theme": "Ventoy black theme",
 }
 
 QUERY = """
