@@ -65,21 +65,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
-<li><a href="https://github.com/play4cake/games-notify/releases/tag/v0.2.4">games-notify v0.2.4</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/games-notify/releases/tag/v0.2.3">games-notify v0.2.3</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/github-nx-notifications/releases/tag/v0.1.2">GitHub + Nextcloud notify v0.1.2</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.1">Image keeper (Docker) v1.0.1</a> · Dec 28, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.4.1">Desktop HDD stats v1.4.1</a> · Dec 28, 2026</li>
+<li><a href="https://github.com/play4cake/ak820-pro-tool/releases/tag/v0.1.0">AK820 Pro tool v0.1.0</a> · Dec 30, 2026</li>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.1">Desktop HDD stats v1.5.1</a> · Dec 30, 2026</li>
+<li><a href="https://github.com/play4cake/conky-skins/releases/tag/v1.0.0">Conky skins v1.0.0</a> · Dec 30, 2026</li>
+<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.0">Desktop HDD stats v1.5.0</a> · Dec 30, 2026</li>
+<li><a href="https://github.com/play4cake/telegram-visord-notify/releases/tag/v0.5.0">Telegram visord notify v0.5.0</a> · Dec 29, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/6">README: 0.2.4 in the examples, compact badges in one row</a> · games-notify #6</li>
-<li>🟣 <a href="https://github.com/play4cake/desktop-hdd-stats/pull/18">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · Desktop HDD stats #18</li>
-<li>🟣 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/5">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · snapd cleaner #5</li>
-<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/5">README visuals: chat examples, terminal recordings, dashboards, architecture, badges</a> · games-notify #5</li>
-<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/4">0.2.4: stop signal interrupts any poll, not only steamcmd</a> · games-notify #4</li>
-<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/3">0.2.3: stop signal reaches steamcmd; repair an incomplete steamcmd install</a> · games-notify #3</li>
+<li>🟣 <a href="https://github.com/play4cake/github-nx-notifications/pull/8">README: table of contents for both languages</a> · GitHub + Nextcloud notify #8</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/12">Add ak820-pro-tool and games-notify</a> · play4cake.github.io #12</li>
+<li>🟣 <a href="https://github.com/play4cake/conky-skins/pull/7">README: table of contents for both languages</a> · Conky skins #7</li>
+<li>🟣 <a href="https://github.com/play4cake/hw-error-notify/pull/7">README: table of contents for both languages</a> · HW error notify #7</li>
+<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/8">Add SECURITY.md, one README table of contents for both languages</a> · Games notify #8</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/22">Add ak820-pro-tool and games-notify, fix release badges</a> · play4cake #22</li>
 </ul>
 </td>
 </tr>
