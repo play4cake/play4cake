@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Refresh the profile README activity block and metrics/metrics.svg.
+"""EN: Refresh the profile README activity block and metrics/metrics.svg.
 
-Standard library only. Reads public data through the GitHub GraphQL API
-with the token from GITHUB_TOKEN (the built-in Actions token is enough).
+  Standard library only. Reads public data through the GitHub GraphQL API
+  with the token from GITHUB_TOKEN (the built-in Actions token is enough).
+RU: Обновляет блок активности в README профиля и metrics/metrics.svg.
+
+  Только стандартная библиотека. Читает публичные данные через GitHub GraphQL API
+  с токеном из GITHUB_TOKEN (хватает встроенного токена Actions).
 """
 import datetime as dt
 import html
@@ -18,7 +22,8 @@ README = ROOT / "README.md"
 SVG_OUT = ROOT / "metrics" / "metrics.svg"
 LOGIN = os.environ.get("PROFILE_LOGIN", "play4cake")
 
-# Short labels for long repository names in the activity table.
+# EN: Short labels for long repository names in the activity table.
+# RU: Короткие подписи для длинных имён репозиториев в таблице активности.
 SHORT = {
     "lgsm-killingfloor1-dedicated-achievements-whitelisted": "Killing Floor 1 server",
     "lgsm-rust-dedicated-steamdeck-verified-modded": "Rust server",
@@ -85,7 +90,8 @@ query($login: String!, $prs: String!, $merged: String!, $opened: String!, $merge
 """
 
 
-# Pull Shark achievement: merged pull requests, levels x1..x4.
+# EN: Pull Shark achievement: merged pull requests, levels x1..x4.
+# RU: Достижение Pull Shark: слитые pull request, уровни x1..x4.
 PULL_SHARK = (2, 16, 128, 1024)
 
 
@@ -116,7 +122,7 @@ def short_date(iso):
     return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).strftime("%b %d, %Y")
 
 
-# ---------- README activity block ----------
+# --- README activity block · блок активности в README ---
 
 def activity_block(data):
     repos = data["user"]["repositories"]["nodes"]
@@ -165,7 +171,7 @@ def update_readme(block):
     README.write_text(new, encoding="utf-8")
 
 
-# ---------- metrics SVG ----------
+# --- metrics SVG · SVG с показателями ---
 
 BG, BORDER, TEXT, MUTED = "#0d1117", "#30363d", "#e6edf3", "#8b949e"
 ACCENT, ACCENT2 = "#3fd0c9", "#5aa8ff"
@@ -204,7 +210,7 @@ def calendar(x, y, weeks):
     out = [f'<text x="{x}" y="{y}" class="h">Contributions · last 20 weeks</text>']
     for wi, week in enumerate(weeks[-20:]):
         for day in week["contributionDays"]:
-            wd = dt.date.fromisoformat(day["date"]).isoweekday() % 7  # Sunday = 0
+            wd = dt.date.fromisoformat(day["date"]).isoweekday() % 7  # Sunday = 0 · воскресенье = 0
             out.append(f'<rect x="{x + wi * 14}" y="{y + 18 + wd * 14}" width="11" height="11" rx="2" '
                        f'fill="{LEVELS[level(day["contributionCount"])]}"><title>{esc(day["date"])}: '
                        f'{day["contributionCount"]}</title></rect>')
@@ -247,7 +253,9 @@ def languages(x, y, width, repos):
 
 
 def pull_requests(y, width, data, days):
-    """Row with all-time pull request counts, the last 7 days and Pull Shark progress."""
+    """EN: Row with all-time pull request counts, the last 7 days and Pull Shark progress.
+    RU: Строка с числом pull request за всё время, последними 7 днями и прогрессом Pull Shark.
+    """
     merged, opened = data["merged"]["issueCount"], data["opened"]["issueCount"]
     week = sum(d["contributionCount"] for d in days[-7:])
     out = [f'<text x="30" y="{y}" class="h">Pull requests · all time</text>']
