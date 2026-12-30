@@ -46,6 +46,9 @@ SHORT = {
     "image-keeper-dockerd": "Image keeper (Docker)",
     "jobs-feed": "jobs-feed",
     "github-nx-notifications": "GitHub + Nextcloud notify",
+    "telegram-visord-notify": "Telegram visord notify",
+    "games-notify": "Games notify",
+    "ak820-pro-tool": "AK820 Pro tool",
 }
 
 QUERY = """
