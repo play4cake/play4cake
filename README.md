@@ -65,21 +65,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.1.2">Image keeper v1.1.2</a> · Dec 30, 2026</li>
+<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.2">Image keeper (Docker) v1.0.2</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/ak820-pro-tool/releases/tag/v0.1.0">AK820 Pro tool v0.1.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.1">Desktop HDD stats v1.5.1</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/conky-skins/releases/tag/v1.0.0">Conky skins v1.0.0</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.0">Desktop HDD stats v1.5.0</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/telegram-visord-notify/releases/tag/v0.5.0">Telegram visord notify v0.5.0</a> · Dec 29, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>🟣 <a href="https://github.com/play4cake/github-nx-notifications/pull/8">README: table of contents for both languages</a> · GitHub + Nextcloud notify #8</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/12">Add ak820-pro-tool and games-notify</a> · play4cake.github.io #12</li>
-<li>🟣 <a href="https://github.com/play4cake/conky-skins/pull/7">README: table of contents for both languages</a> · Conky skins #7</li>
-<li>🟣 <a href="https://github.com/play4cake/hw-error-notify/pull/7">README: table of contents for both languages</a> · HW error notify #7</li>
-<li>🟣 <a href="https://github.com/play4cake/games-notify/pull/8">Add SECURITY.md, one README table of contents for both languages</a> · Games notify #8</li>
-<li>🟣 <a href="https://github.com/play4cake/play4cake/pull/22">Add ak820-pro-tool and games-notify, fix release badges</a> · play4cake #22</li>
+<li>🟣 <a href="https://github.com/play4cake/steamhunters-friends-autoupdater/pull/9">Dependabot: keep the GitHub Actions up to date</a> · SteamHunters autoupdater #9</li>
+<li>🟣 <a href="https://github.com/play4cake/snapd-daily-cleaner/pull/7">README: badges of the same size as in the other repositories</a> · snapd cleaner #7</li>
+<li>🟣 <a href="https://github.com/play4cake/dozzle-agent-socket-proxy/pull/7">Add CHANGELOG.md</a> · Dozzle agent socket proxy #7</li>
+<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-voice-exporter/pull/8">Add CHANGELOG.md</a> · Grafana voice exporter #8</li>
+<li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/13">Add CHANGELOG.md and SECURITY.md</a> · play4cake.github.io #13</li>
+<li>🟣 <a href="https://github.com/play4cake/dns-resolver-checker/pull/11">Add CHANGELOG.md</a> · DNS resolver checker #11</li>
 </ul>
 </td>
 </tr>
