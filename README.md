@@ -66,21 +66,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.6.0">jobs-feed v1.6.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/ventoy-black-theme/releases/tag/v0.1.0">Ventoy black theme v0.1.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.1.2">Image keeper v1.1.2</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.2">Image keeper (Docker) v1.0.2</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/ak820-pro-tool/releases/tag/v0.1.0">AK820 Pro tool v0.1.0</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/desktop-hdd-stats/releases/tag/v1.5.1">Desktop HDD stats v1.5.1</a> · Dec 30, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/14">1.6.0: allow list, more hh.ru and Avito emails</a> · jobs-feed #14</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/24">Add ventoy-black-theme</a> · play4cake #24</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/15">Add ventoy-black-theme</a> · play4cake.github.io #15</li>
 <li>🟣 <a href="https://github.com/play4cake/valheim-server-builder/pull/4">Comments in English and Russian</a> · Valheim builder #4</li>
 <li>🟣 <a href="https://github.com/play4cake/telegram-visord-notify/pull/6">Comments in English and Russian</a> · Telegram visord notify #6</li>
 <li>🟣 <a href="https://github.com/play4cake/image-keeper-dockerd/pull/10">Comments in English and Russian</a> · Image keeper (Docker) #10</li>
-<li>🟣 <a href="https://github.com/play4cake/xfce-panels-gnome-style/pull/12">Comments in English and Russian</a> · Xfce panels #12</li>
 </ul>
 </td>
 </tr>
