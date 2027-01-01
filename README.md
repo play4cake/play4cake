@@ -66,21 +66,21 @@ Self-hosting, game servers and small tools that save clicks.<br>
 <tr valign="top">
 <td>
 <ul>
+<li><a href="https://github.com/play4cake/elecard-deploy/releases/tag/v1.0.2">Elecard deploy v1.0.2</a> · Dec 31, 2026</li>
+<li><a href="https://github.com/play4cake/grafana-dashboards-voice-exporter/releases/tag/v1.0.1">Grafana voice exporter v1.0.1</a> · Dec 31, 2026</li>
+<li><a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/releases/tag/v1.1.1">Grafana Valheim exporter v1.1.1</a> · Dec 31, 2026</li>
 <li><a href="https://github.com/play4cake/jobs-feed/releases/tag/v1.6.0">jobs-feed v1.6.0</a> · Dec 30, 2026</li>
 <li><a href="https://github.com/play4cake/ventoy-black-theme/releases/tag/v0.1.0">Ventoy black theme v0.1.0</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/image-keeper/releases/tag/v1.1.2">Image keeper v1.1.2</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/image-keeper-dockerd/releases/tag/v1.0.2">Image keeper (Docker) v1.0.2</a> · Dec 30, 2026</li>
-<li><a href="https://github.com/play4cake/ak820-pro-tool/releases/tag/v0.1.0">AK820 Pro tool v0.1.0</a> · Dec 30, 2026</li>
 </ul>
 </td>
 <td>
 <ul>
+<li>🟣 <a href="https://github.com/play4cake/elecard-deploy/pull/8">Release 1.0.2</a> · Elecard deploy #8</li>
+<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-valheim-exporter/pull/10">Release 1.1.1</a> · Grafana Valheim exporter #10</li>
+<li>🟣 <a href="https://github.com/play4cake/grafana-dashboards-voice-exporter/pull/10">Release 1.0.1</a> · Grafana voice exporter #10</li>
 <li>🟣 <a href="https://github.com/play4cake/jobs-feed/pull/14">1.6.0: allow list, more hh.ru and Avito emails</a> · jobs-feed #14</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake/pull/24">Add ventoy-black-theme</a> · play4cake #24</li>
 <li>🟣 <a href="https://github.com/play4cake/play4cake.github.io/pull/15">Add ventoy-black-theme</a> · play4cake.github.io #15</li>
-<li>🟣 <a href="https://github.com/play4cake/valheim-server-builder/pull/4">Comments in English and Russian</a> · Valheim builder #4</li>
-<li>🟣 <a href="https://github.com/play4cake/telegram-visord-notify/pull/6">Comments in English and Russian</a> · Telegram visord notify #6</li>
-<li>🟣 <a href="https://github.com/play4cake/image-keeper-dockerd/pull/10">Comments in English and Russian</a> · Image keeper (Docker) #10</li>
 </ul>
 </td>
 </tr>
